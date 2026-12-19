@@ -1,0 +1,6 @@
+{
+  "name": "Light Wars AR",
+  "description": "Fast-paced WebAR sci-fi combat game built with Three.js and WebXR, featuring a seamless desktop cyberpunk simulator mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
